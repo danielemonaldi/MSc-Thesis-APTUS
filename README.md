@@ -4,8 +4,18 @@
 ![Foundry](https://img.shields.io/badge/Foundry-FF0000?style=for-the-badge&logo=Rust&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aptus-dapp.vercel.app)
+[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24666963-024DAD?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24666963)
 
 **APTUS** is a decentralized framework designed to manage the authenticity, provenance, and lifecycle traceability of high-value physical assets (with a focus on luxury watches). By bridging the physical-digital gap, it transforms tangible goods into verifiable digital identities, eliminating information asymmetry in the secondary market.
+
+## 🌐 Live Demo
+
+The decentralized application is deployed and publicly accessible at **[aptus-dapp.vercel.app](https://aptus-dapp.vercel.app)**.
+
+> **Wallet Required:** To interact with the dApp, you need a Web3 wallet such as **[MetaMask](https://metamask.io/)** (or any wallet supported by RainbowKit) connected to the **Ethereum Sepolia Testnet**.
+
+---
 
 ## 🌟 Key Features
 
@@ -66,7 +76,7 @@ anvil
 ```
 In a new terminal window, deploy the contracts locally:
 ```bash
-forge script script/DeployAptus.s.sol --rpc-url http://127.0.0.1:8545 --broadcast
+forge script script/DeployAptus.s.sol --rpc-url [http://127.0.0.1:8545](http://127.0.0.1:8545) --broadcast
 ```
 
 ### 2. dApp Setup (`/dapp`)
@@ -95,5 +105,22 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to interact 
 
 ---
 
-## 📄 License & Academic Context
-This project was developed as part of a Master's Thesis in Computer Science at the University of Camerino (Italy). It serves as a Proof of Concept (PoC) for exploring decentralized supply chains and digital product passports.
+## 📄 Academic Context & Citation
+
+This project was developed as part of a Master's Thesis in Computer Science (LM-18) at the **University of Camerino** (Italy), supervised by Prof. Andrea Morichetta. It serves as a Proof of Concept (PoC) for exploring decentralized supply chains and digital product passports.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24666963.svg)](https://doi.org/10.5281/zenodo.24666963) — **[Read the full Master's Thesis on Zenodo (PDF)](https://doi.org/10.5281/zenodo.24666963)**
+
+If you reference this work, you can cite it using the following BibTeX entry:
+
+```bibtex
+@mastersthesis{monaldi2026aptus,
+  author       = {Monaldi, Daniele},
+  title        = {A Blockchain-based Framework for Authenticity, Provenance, and Traceability of Physical Assets: Design and Implementation with a Case Study on Luxury Watches},
+  school       = {University of Camerino},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24666963},
+  url          = {[https://doi.org/10.5281/zenodo.24666963](https://doi.org/10.5281/zenodo.24666963)}
+}
+```
